@@ -2,7 +2,7 @@
 
 > _(one-line pitch: what Juno does, for whom, in one sentence)_
 
-_Rebecca Dagnew · #ai-product-management-nov14-26-weekend · 11.14.2026_
+_Rebecca Dagnew · AI Product Management nov14-26-weekend Cohurt· 11.14.2026_
 
 This repo is my final project for the **AI Product Management Certification**. Each module's artifact lives in its own folder.
 
