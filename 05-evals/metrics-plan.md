@@ -50,10 +50,3 @@ _All thresholds are estimates for this project._
 ## Stop line
 
 > If Juno hasn't cut weekly feedback analysis below 90 minutes, including checking time, by week 6, or if it fabricates evidence more than once, we stop using it.
-
-## Open questions
-
-1. The real baseline: replace the 2-hour estimate after two logged weeks.
-2. Whether 6 weeks gives enough weekly reports to judge.
-3. The cost per successful report: no RocketShip document gives model pricing or volume.
-4. Whether faster analysis actually speeds decisions, given that RocketShip's bottlenecks also include pod capacity and approvals (the "goal isn't moving" pattern).
