@@ -10,6 +10,8 @@ PMs spend less time turning a week of raw customer feedback into a prioritized p
 
 ## Step 2 · Goal metric, baseline, target
 
+**SMART goal:** Reduce the PM hours spent each week turning raw customer feedback into a trusted, prioritized problem list, including time spent checking Juno's output, **from 2 hours to 45 minutes within 6 weeks of launch**, while every sampled output still passes the `rubric.md` pass bar.
+
 | Item | Value |
 |---|---|
 | **Goal metric** | PM hours per week from raw feedback to a trusted, prioritized problem list, **including time spent checking Juno's output** |
